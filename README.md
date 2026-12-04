@@ -37,7 +37,7 @@ Soy **Javier Astaroth**, fundador e investigador principal de **NIGHTTRACE Secur
 | **[Sentinel Audit](https://github.com/nighttracesec/sentinel-audit)** | Orquestación de auditores con evidencia | Cobertura y trazabilidad determinista con adjudicación humana |
 | **[Sentinel Oracle](https://github.com/nighttracesec/sentinel-oracle)** | Autorización física de merges | Firmas WebAuthn/FIDO2 con separación de autoridad |
 | **[Sentinel Runtime](https://github.com/nighttracesec/sentinel-runtime)** | Telemetría Linux/Kubernetes | Correlación de procesos eBPF (Tetragon), `sentinel-runtime-incident-v1` y cadena de custodia SQLite |
-| **Sentinel Benchmark & Decoys** | Evaluación empírica de escáneres | 50 vectores de evasión en 10 categorías y laboratorio de canarios sintéticos |
+| **[Sentinel Benchmark](https://github.com/nighttracesec/sentinel-benchmark)** | Evaluación empírica de escáneres | 50 vectores de evasión en 10 categorías |
 
 ---
 
