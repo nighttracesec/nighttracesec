@@ -70,12 +70,15 @@ Para coordinar alcance y disponibilidad: `nighttracesec@gmail.com` o `sleytherja
 
 ## Contribuciones Aceptadas en Proyectos Externos
 
-Pull requests abiertos desde `@javier20dev25` y **fusionados** en repositorios de terceros (excluyendo repositorios propios):
+Pull requests abiertos desde `@javier20dev25` y **fusionados** en repositorios de terceros (excluyendo repositorios propios), ordenados por fecha de merge:
 
-- **[punkpeye/fastmcp#303](https://github.com/punkpeye/fastmcp/pull/303)** — Recomendaciones de hardening de CI/CD.
-- **[deepzz0/awesome-fido2#1](https://github.com/deepzz0/awesome-fido2/pull/1)** — Inclusión de Sentinel Oracle en el catálogo oficial de la comunidad FIDO2.
+- **`securego/gosec` #1839** — Evita el checkout de forks en el job privilegiado de revisión con IA. ([commit](https://github.com/securego/gosec/commit/bf79d426d80c123c863146937d400413bd37cc33))
+- **`nasa/spacewasm` #220** — Sanitiza contenido suministrado por artefactos en el workflow de comentarios. ([commit](https://github.com/nasa/spacewasm/commit/190e1673373c90487a776f29cb1a4dc1bb43f43c))
+- **`bordoni/fakerpress` #250** — Usa `oven-sh/setup-bun` en el workflow de ZIP. ([merge commit](https://github.com/bordoni/fakerpress/commit/2f05604d0c4d495fdec9325538aabfece5fcfe94))
+- **`punkpeye/fastmcp` #303** — Hardening de CI/CD (1 problema de seguridad, 6 buenas prácticas). ([commit](https://github.com/punkpeye/fastmcp/commit/973192a841b717a1383d1a79ad5c2cf1d48b8d9a))
+- **`deepzz0/awesome-fido2` #1** — Inclusión de Sentinel Oracle en el catálogo oficial de la comunidad FIDO2. ([merge commit](https://github.com/deepzz0/awesome-fido2/commit/6cfa3aed37db16846413233a000f99f8413dbda4))
 
-*(Nota: debido a la suspensión actual de `@javier20dev25`, GitHub oculta temporalmente en su API/índice de búsqueda el listado histórico de PRs de esa cuenta.)*
+*(Nota: por la suspensión de `@javier20dev25`, GitHub oculta las páginas de esos PRs; por eso cada entrada enlaza al commit de merge/aterrizaje, que permanece público.)*
 
 ---
 
