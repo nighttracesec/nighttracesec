@@ -9,6 +9,14 @@ Cuenta principal del fundador (en revisión / apelación): [@javier20dev25](http
 
 ---
 
+## Procedencia de los repositorios
+
+Los repositorios de esta organización se publicaron originalmente bajo el perfil personal [@javier20dev25](https://github.com/javier20dev25). Tras la suspensión de esa cuenta, el código, el historial y los artefactos se mantienen en [@nighttracesec](https://github.com/nighttracesec). La fuente canónica vigente es esta organización; los remotos o enlaces antiguos que apunten a `javier20dev25` se conservan solo como referencia histórica.
+
+Los tags y releases de `nighttracesec` identifican el estado publicado de cada repositorio. No se reescribió el historial de commits.
+
+---
+
 ## Sobre el Fundador
 
 Soy **Javier Astaroth**, fundador e investigador principal de **NIGHTTRACE Security Intelligence** e inspector de aduanas en Nicaragua. Diseño infraestructura determinista y *fail-closed* para seguridad de cadena de suministro, criptografía híbrida post-cuántica, telemetría eBPF en tiempo de ejecución y gobernanza de agentes de IA.
@@ -30,6 +38,33 @@ Soy **Javier Astaroth**, fundador e investigador principal de **NIGHTTRACE Secur
 | **[Sentinel Oracle](https://github.com/nighttracesec/sentinel-oracle)** | Autorización física de merges | Firmas WebAuthn/FIDO2 con separación de autoridad |
 | **[Sentinel Runtime](https://github.com/nighttracesec/sentinel-runtime)** | Telemetría Linux/Kubernetes | Correlación de procesos eBPF (Tetragon), `sentinel-runtime-incident-v1` y cadena de custodia SQLite |
 | **Sentinel Benchmark & Decoys** | Evaluación empírica de escáneres | 50 vectores de evasión en 10 categorías y laboratorio de canarios sintéticos |
+
+---
+
+## Auditorías de repositorios (a solicitud)
+
+Aplicamos el mismo flujo de auditoría que usamos en nuestros propios repositorios a un repositorio externo, con alcance acordado por escrito. No es un escaneo automático: cada etapa registra qué se ejecutó, qué quedó fuera y con qué evidencia. El flujo combina análisis estático, verificación de cobertura, contención de ejecución y atestación criptográfica:
+
+```mermaid
+flowchart LR
+    Repo["Repositorio objetivo\n(código, dependencias, CI/CD)"] --> S1["1. Sentinel CLI\nSAST, secretos, supply-chain\ny workflows GitHub Actions"]
+    S1 --> S2["2. Sentinel Audit\nRegistro de cobertura real\ny adjudicación humana de hallazgos"]
+    S2 --> S3["3. NOARTEX + Sentinel Runtime\nEjecución aislada de pruebas\ny telemetría eBPF / rollback"]
+    S3 --> S4["4. Sigweld + Sentinel Oracle\nAtestación híbrida Ed25519 + ML-DSA\ny autorización de cambios"]
+```
+
+1. **Detección determinista (`Sentinel CLI`):** Escaneo local de código fuente, árbol de dependencias, scripts de instalación y workflows de CI/CD (`pull_request_target`, `workflow_run`, pines SHA, permisos).
+2. **Orquestación y cobertura (`Sentinel Audit`):** Ejecución de analizadores con registro explícito de qué se analizó y qué quedó fuera de alcance; ninguna señal se reporta como limpia si el verificador no se ejecutó.
+3. **Verificación en entorno controlado (`NOARTEX` + `Sentinel Runtime`):** Cuando se requiere reproducir comportamiento en tiempo de ejecución, las pruebas se ejecutan bajo límites de capacidad (`R0–R3`) y observación de procesos/red mediante eBPF.
+4. **Atestación y trazabilidad (`Sigweld` + `Sentinel Oracle`):** Los reportes, manifiestos y artefactos resultantes pueden sellarse con firma híbrida post-cuántica (`Ed25519 + ML-DSA-65/87`) y verificación de integridad para evitar alteraciones posteriores.
+
+**Alcance y límites**
+
+- Análisis estático y de cadena de suministro; la ejecución dinámica solo ocurre en un entorno aislado y con autorización del propietario.
+- Los hallazgos se entregan con cobertura explícita y adjudicación humana. Nada se publica ni se envía a terceros sin aprobación.
+- No se accede a repositorios privados, credenciales ni infraestructura de terceros sin autorización.
+
+Para coordinar alcance y disponibilidad: `nighttracesec@gmail.com` o `sleytherjavier2025@gmail.com`.
 
 ---
 
