@@ -33,6 +33,17 @@ Soy **Javier Astaroth**, fundador e investigador principal de **NIGHTTRACE Secur
 
 ---
 
+## Contribuciones Aceptadas en Proyectos Externos
+
+Pull requests abiertos desde `@javier20dev25` y **fusionados** en repositorios de terceros (excluyendo repositorios propios):
+
+- **[punkpeye/fastmcp#303](https://github.com/punkpeye/fastmcp/pull/303)** — Recomendaciones de hardening de CI/CD.
+- **[deepzz0/awesome-fido2#1](https://github.com/deepzz0/awesome-fido2/pull/1)** — Inclusión de Sentinel Oracle en el catálogo oficial de la comunidad FIDO2.
+
+*(Nota: debido a la suspensión actual de `@javier20dev25`, GitHub oculta temporalmente en su API/índice de búsqueda el listado histórico de PRs de esa cuenta.)*
+
+---
+
 ## Stack Tecnológico y Métricas
 
 | Dominio | Tecnologías principales |
