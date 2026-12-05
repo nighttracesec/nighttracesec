@@ -82,6 +82,18 @@ Pull requests abiertos desde `@javier20dev25` y **fusionados** en repositorios d
 
 ---
 
+## Pull Requests Abiertos en Proyectos Externos
+
+PRs enviados desde `@javier20dev25` que siguen abiertos (no fusionados al 2026-12-04):
+
+- **`fastify/fastify` #7141** — `ci: replace unverified remote curl install with corepack enable in package-manager-ci`. ([PR](https://github.com/fastify/fastify/pull/7141))
+- **`googleapis/js-genai` #2091** — `fix(build): remove automatic prepare lifecycle script to harden supply chain install`. ([PR](https://github.com/googleapis/js-genai/pull/2091))
+- **`modelcontextprotocol/typescript-sdk` #2603** — `Sentinel: harden CI/CD (29 best practices)`. ([PR](https://github.com/modelcontextprotocol/typescript-sdk/pull/2603))
+
+*(Nota: las páginas de estos PRs también pueden no resolver mientras la cuenta esté suspendida.)*
+
+---
+
 ## Stack Tecnológico y Métricas
 
 | Dominio | Tecnologías principales |
