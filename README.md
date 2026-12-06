@@ -6,7 +6,7 @@
 
 **Customs inspector · Data analysis and business intelligence · Independent security software projects**
 
-Nicaragua · [Email](mailto:sleytherjavier2025@gmail.com) · [Curriculum vitae](CV_Sleyther_Javier_Perez_Delgado.md) · [Plain-text CV](CV_Sleyther_Javier_Perez_Delgado.txt)
+Nicaragua · [Email](mailto:sleytherjavier2025@gmail.com) · [CV (Markdown)](CV_Sleyther_Javier_Perez_Delgado.md) · [CV (Word)](CV_Sleyther_Javier_Perez_Delgado.docx) · [CV (plain text)](CV_Sleyther_Javier_Perez_Delgado.txt)
 
 I work in customs inspection and compliance, and pursue software security and cryptographic engineering through independent open-source projects. My current technical interests include post-quantum cryptography migration, artifact signing and verification, software supply-chain security, CI/CD controls, and evidence-led security assessment.
 
@@ -41,4 +41,4 @@ Selected changes merged into external projects; each link points to the public c
 
 I have more than four years of experience as an Inspector de Aduanas at Nicaragua’s Dirección General de Servicios Aduaneros. I am completing university studies in Customs Administration and Public Accounting and Finance, alongside training in data science and business intelligence.
 
-For a concise employment history, education, and project summary, see the [CV in Markdown](CV_Sleyther_Javier_Perez_Delgado.md) or [plain text](CV_Sleyther_Javier_Perez_Delgado.txt).
+For an employment history, education, and project summary, use the [Markdown CV](CV_Sleyther_Javier_Perez_Delgado.md), [Word CV](CV_Sleyther_Javier_Perez_Delgado.docx), or [plain-text CV](CV_Sleyther_Javier_Perez_Delgado.txt).

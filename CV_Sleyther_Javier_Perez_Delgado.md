@@ -32,10 +32,10 @@ En proyectos independientes de código abierto, diseño y mantengo herramientas 
 **2024–Actualidad · Trabajo independiente**
 
 - Diseño y mantenimiento de herramientas defensivas de código abierto relacionadas con seguridad de la cadena de suministro, confianza criptográfica y gobernanza de agentes de IA.
-- **[SigWeld](https://github.com/nighttracesec/sigweld):** proyecto en evolución para firmar y verificar artefactos, con perfiles Ed25519 y ML-DSA, sobres y políticas de confianza.
-- **[Q-AUDIT](https://github.com/nighttracesec/Q-AUDIT):** skill para agentes y utilidad local de inventario que ayuda a evaluar preparación postcuántica y documentar planes de migración y pruebas.
-- **[Sentinel CLI](https://github.com/nighttracesec/sentinel-cli):** análisis defensivo de código y flujos CI/CD.
-- **[NOARTEX](https://github.com/nighttracesec/NOARTEX):** proyecto de coordinación y gobernanza para agentes de programación.
+- **SigWeld** ([repositorio](https://github.com/nighttracesec/sigweld)): proyecto en evolución para firmar y verificar artefactos, con perfiles Ed25519 y ML-DSA, sobres y políticas de confianza.
+- **Q-AUDIT** ([repositorio](https://github.com/nighttracesec/Q-AUDIT)): skill para agentes y utilidad local de inventario que ayuda a evaluar preparación postcuántica y documentar planes de migración y pruebas.
+- **Sentinel CLI** ([repositorio](https://github.com/nighttracesec/sentinel-cli)): análisis defensivo de código y flujos CI/CD.
+- **NOARTEX** ([repositorio](https://github.com/nighttracesec/NOARTEX)): proyecto de coordinación y gobernanza para agentes de programación.
 - Documentación de límites, preguntas de interoperabilidad y requisitos de verificación como parte del trabajo técnico.
 
 ## Educación
