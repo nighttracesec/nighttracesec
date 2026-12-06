@@ -51,6 +51,10 @@ I work in customs administration and trade compliance at Nicaragua's Directorate
 - [punkpeye/fastmcp #303](https://github.com/punkpeye/fastmcp/pull/303) - CI/CD hardening. [Commit](https://github.com/punkpeye/fastmcp/commit/973192a841b717a1383d1a79ad5c2cf1d48b8d9a)
 - [deepzz0/awesome-fido2 #1](https://github.com/deepzz0/awesome-fido2/pull/1) - Added Sentinel Oracle to a FIDO2 community catalog. [Merge commit](https://github.com/deepzz0/awesome-fido2/commit/6cfa3aed37db16846413233a000f99f8413dbda4)
 
+## OPEN PULL REQUEST
+
+- [AdaptiveCpp/AdaptiveCpp #2366](https://github.com/AdaptiveCpp/AdaptiveCpp/pull/2366) - Open proposal to harden the self-hosted benchmark workflow with least-privilege permissions, removal of the contributor-triggerable `edited` event, and `persist-credentials: false`. Status checked December 6, 2026; awaiting maintainer review.
+
 ## CORE SKILLS
 
 - Customs and trade: customs control, import/export documentation, tariff classification, valuation review, trade compliance.
