@@ -110,3 +110,9 @@ PRs enviados desde `@javier20dev25` que siguen abiertos (no fusionados al 2026-1
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nighttracesec&theme=transparent" alt="Lenguajes en nighttracesec" height="160" />
   </a>
 </p>
+
+---
+
+## Pull Requests abiertas (en revision)
+
+- **AdaptiveCpp/AdaptiveCpp #2366** - CI/CD hardening of the self-hosted benchmark workflow: least privilege instead of write-all, remove the contributor-triggerable 'edited' event, and set persist-credentials: false. ([PR #2366](https://github.com/AdaptiveCpp/AdaptiveCpp/pull/2366))
