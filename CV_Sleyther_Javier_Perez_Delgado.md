@@ -1,78 +1,61 @@
 # Sleyther Javier Pérez Delgado
 
-**Inspector de Aduanas | Análisis de Datos e Inteligencia de Negocios | Desarrollo independiente de software de seguridad**
+**Customs Operations, Data and Business Intelligence, Security Engineering**
 
-Nicaragua  
-Correo: [sleytherjavier2025@gmail.com](mailto:sleytherjavier2025@gmail.com)  
-GitHub: [github.com/nighttracesec](https://github.com/nighttracesec)  
-Portafolio: [NightTrace](https://sentinel-psi-nine.vercel.app/nighttrace)  
-Nombre público en proyectos: Javier Astaroth
+Nicaragua<br>
+Email: [sleytherjavier2025@gmail.com](mailto:sleytherjavier2025@gmail.com)<br>
+Agency: [nighttracesec@gmail.com](mailto:nighttracesec@gmail.com)<br>
+GitHub: [nighttracesec](https://github.com/nighttracesec)<br>
+Portfolio: [NIGHTTRACE Security Intelligence](https://sentinel-psi-nine.vercel.app/nighttrace)
 
-## Perfil profesional
+I work in customs administration and trade compliance at Nicaragua's Directorate General of Customs (DGA), with experience in documentation review, inspection, tariff classification, valuation, and import/export controls since November 2022. I am pursuing undergraduate studies in Customs Administration and Public Accounting and Finance, completed technical training in Business Intelligence, and continue formal study in Data Science. I also founded NIGHTTRACE Security Intelligence and build open-source tools across application security, software supply-chain assurance, runtime evidence, agent governance, and post-quantum migration readiness.
 
-Inspector de Aduanas con más de cuatro años de experiencia en la Dirección General de Servicios Aduaneros (DGA) de Nicaragua, apoyando procesos de control aduanero, revisión documental, clasificación, valoración y cumplimiento del comercio exterior. Cursa estudios universitarios en Administración de Aduanas y Contaduría Pública y Finanzas; cuenta con formación completada en Inteligencia de Negocios y continúa su formación en Ciencia de Datos.
 
-En proyectos independientes de código abierto, diseño y mantengo herramientas de seguridad de software y trabajo aplicado en ingeniería criptográfica. Mis proyectos públicos abordan la firma y verificación de artefactos, la evaluación de migración postcuántica y la seguridad de la cadena de suministro de software y de CI/CD. Los describo como trabajo de ingeniería e investigación en desarrollo; no como certificaciones comerciales ni productos auditados externamente.
+## PROFESSIONAL EXPERIENCE
 
-## Experiencia profesional
+**Customs Inspector, Directorate General of Customs (DGA), Nicaragua, November 2022 to Present**
 
-### Inspector de Aduanas — Dirección General de Servicios Aduaneros (DGA), Nicaragua
+- Review customs declarations, commercial documentation, and goods associated with import and export operations.
+- Support customs control and verification, including tariff classification and valuation review.
+- Apply customs and foreign-trade requirements with attention to compliance, accuracy, and operational facilitation.
+- Organize operational information and apply Business Intelligence concepts to reporting and process review.
 
-**Noviembre de 2022–Actualidad**
+## EDUCATION AND TRAINING
 
-- Revisión de documentación aduanera y mercancías asociadas a operaciones de importación y exportación.
-- Apoyo a procesos de control y verificación, incluida la revisión de clasificación arancelaria y valoración.
-- Aplicación de normativa aduanera y de comercio exterior con enfoque en cumplimiento y facilitación.
-- Organización y análisis de información operativa mediante conceptos de análisis de datos e inteligencia de negocios.
+- B.A. studies in Customs Administration, National Agrarian University (UNA), Nicaragua, in progress (third year).
+- B.A. studies in Public Accounting and Finance, National Autonomous University of Nicaragua, León (UNAN-León), in progress (third year).
+- Business Intelligence Technician, Fundación Carlos Slim, completed.
+- Data Scientist program, Fundación Carlos Slim, in progress.
+- Additional training: Commercial Relations and Marketing, Google; customs and related technical courses, INATEC.
 
-## Proyectos independientes de software y seguridad
+## OPEN-SOURCE PROJECTS AND TECHNICAL LEADERSHIP
 
-### Proyectos open source de NightTrace
+**Founder and CEO, NIGHTTRACE Security Intelligence, 2024 to Present, [GitHub organization](https://github.com/nighttracesec)**
 
-**2024–Actualidad · Trabajo independiente**
+- Lead independent design, implementation, documentation, and maintenance of defensive software projects. The portfolio combines security engineering with customs operations, data analysis, and evidence-focused workflows.
+- Sentinel CLI, [repository](https://github.com/nighttracesec/sentinel-cli) - Local-first SAST and software supply-chain checks for code, dependencies, CI/CD workflows, and build context; includes agent skills and an MCP interface.
+- Sentinel Audit, [repository](https://github.com/nighttracesec/sentinel-audit) - Orchestrates existing analyzers, records executed checks and coverage, and keeps human review in the reporting process; it is an audit orchestrator, not a vulnerability detector.
+- Sentinel Runtime, [repository](https://github.com/nighttracesec/sentinel-runtime) - Early-stage Linux/Kubernetes telemetry service that consumes selected Tetragon events, correlates process activity, and records a local hash-chained ledger. Observe-only; not an EDR product.
+- Sentinel Oracle, [repository](https://github.com/nighttracesec/sentinel-oracle) - WebAuthn/FIDO2-based authorization workflow for protected merges with separated approval authority.
+- Sentinel Benchmark, [repository](https://github.com/nighttracesec/sentinel-benchmark) - Evaluation corpus of 50 evasion vectors across 10 categories for SAST, dependency, and CI security checks.
+- Sentinel Cloud - Shared web platform for cloud-backed scans and team workflows; availability depends on the active deployment.
+- NOARTEX, [repository](https://github.com/nighttracesec/NOARTEX) - Defensive coordination infrastructure for AI coding agents, with policy-governed capabilities, execution records, and verified rollback workflows.
+- SigWeld, [repository](https://github.com/nighttracesec/sigweld) - Artifact signing and verification research with hybrid Ed25519 and ML-DSA profiles, trust policies, and integrity evidence. The project distinguishes implemented behavior from experimental work and does not claim external certification.
+- Q-AUDIT, [repository](https://github.com/nighttracesec/Q-AUDIT) - Read-only repository inventory and agent workflow for post-quantum migration readiness, standards applicability, dated provider evidence, and remediation/test planning. It does not certify compliance or quantum safety.
 
-- Diseño y mantenimiento de herramientas defensivas de código abierto relacionadas con seguridad de la cadena de suministro, confianza criptográfica y gobernanza de agentes de IA.
-- **SigWeld** ([repositorio](https://github.com/nighttracesec/sigweld)): proyecto en evolución para firmar y verificar artefactos, con perfiles Ed25519 y ML-DSA, sobres y políticas de confianza.
-- **Q-AUDIT** ([repositorio](https://github.com/nighttracesec/Q-AUDIT)): skill para agentes y utilidad local de inventario que ayuda a evaluar preparación postcuántica y documentar planes de migración y pruebas.
-- **Sentinel CLI** ([repositorio](https://github.com/nighttracesec/sentinel-cli)): análisis defensivo de código y flujos CI/CD.
-- **NOARTEX** ([repositorio](https://github.com/nighttracesec/NOARTEX)): proyecto de coordinación y gobernanza para agentes de programación.
-- Documentación de límites, preguntas de interoperabilidad y requisitos de verificación como parte del trabajo técnico.
+## SELECTED EXTERNAL CONTRIBUTIONS
 
-## Educación
+- [securego/gosec #1839](https://github.com/securego/gosec/pull/1839) - Reduced exposure to fork-controlled code in a privileged automated review workflow. [Commit](https://github.com/securego/gosec/commit/bf79d426d80c123c863146937d400413bd37cc33)
+- [nasa/spacewasm #220](https://github.com/nasa/spacewasm/pull/220) - Sanitized artifact-supplied content before workflow comments. [Commit](https://github.com/nasa/spacewasm/commit/190e1673373c90487a776f29cb1a4dc1bb43f43c)
+- [bordoni/fakerpress #250](https://github.com/bordoni/fakerpress/pull/250) - Updated the ZIP workflow to use the Bun setup action. [Merge commit](https://github.com/bordoni/fakerpress/commit/2f05604d0c4d495fdec9325538aabfece5fcfe94)
+- [punkpeye/fastmcp #303](https://github.com/punkpeye/fastmcp/pull/303) - CI/CD hardening. [Commit](https://github.com/punkpeye/fastmcp/commit/973192a841b717a1383d1a79ad5c2cf1d48b8d9a)
+- [deepzz0/awesome-fido2 #1](https://github.com/deepzz0/awesome-fido2/pull/1) - Added Sentinel Oracle to a FIDO2 community catalog. [Merge commit](https://github.com/deepzz0/awesome-fido2/commit/6cfa3aed37db16846413233a000f99f8413dbda4)
 
-- **Licenciatura en Administración de Aduanas** — Universidad Nacional Agraria (UNA), Nicaragua. En curso; tercer año.
-- **Licenciatura en Contaduría Pública y Finanzas** — Universidad Nacional Autónoma de Nicaragua, León (UNAN-León). En curso; tercer año.
-- **Científico de Datos** — Fundación Carlos Slim. En curso.
-- **Técnico en Inteligencia de Negocios** — Fundación Carlos Slim. Completado.
-- **Bachiller** — Colegio Cristiano Guillermo Delgadillo, 2019.
+## CORE SKILLS
 
-## Cursos y formación complementaria
-
-- Relaciones Comerciales — Google.
-- Marketing — Google.
-- Cursos técnicos de Aduanas y áreas afines — INATEC.
-- Técnico en Inteligencia de Negocios — Fundación Carlos Slim, completado.
-- Científico de Datos — Fundación Carlos Slim, en curso.
-
-## Competencias
-
-- **Aduanas y comercio exterior:** control aduanero, documentación de comercio exterior, clasificación arancelaria, revisión de valoración y cumplimiento de importación/exportación.
-- **Datos e inteligencia de negocios:** SQL, análisis de datos, tableros, indicadores KPI y fundamentos de Python y Ciencia de Datos.
-- **Seguridad de software:** análisis estático, seguridad de cadena de suministro, revisión de dependencias, seguridad de CI/CD y GitHub Actions, flujos de detección de secretos.
-- **Criptografía aplicada:** Ed25519 y perfiles ML-DSA (FIPS 204) en el trabajo de SigWeld; estudio de estándares ML-KEM (FIPS 203) y SLH-DSA (FIPS 205), agilidad criptográfica y verificación de artefactos.
-- **Desarrollo:** JavaScript/Node.js, Python, Git y GitHub Actions.
-- **Idiomas:** español nativo; inglés para lectura de documentación técnica.
-
-## Contribuciones seleccionadas a proyectos open source
-
-Cambios aceptados en repositorios externos, enlazados a sus commits públicos:
-
-- **securego/gosec #1839** — reduce la exposición de código no confiable de pull requests en un job privilegiado de revisión automatizada. [Commit](https://github.com/securego/gosec/commit/bf79d426d80c123c863146937d400413bd37cc33)
-- **nasa/spacewasm #220** — sanitiza contenido de artefactos antes de incluirlo en un comentario de workflow. [Commit](https://github.com/nasa/spacewasm/commit/190e1673373c90487a776f29cb1a4dc1bb43f43c)
-- **bordoni/fakerpress #250** — usa la acción de configuración de Bun en el workflow de generación de ZIP. [Merge commit](https://github.com/bordoni/fakerpress/commit/2f05604d0c4d495fdec9325538aabfece5fcfe94)
-- **punkpeye/fastmcp #303** — endurecimiento de CI/CD. [Merge commit](https://github.com/punkpeye/fastmcp/commit/973192a841b717a1383d1a79ad5c2cf1d48b8d9a)
-- **deepzz0/awesome-fido2 #1** — incorpora Sentinel Oracle al catálogo de servidores FIDO2. [Merge commit](https://github.com/deepzz0/awesome-fido2/commit/6cfa3aed37db16846413233a000f99f8413dbda4)
-
-## Información adicional
-
-Referencias y documentación de proyectos están disponibles en los repositorios enlazados. Interés en puestos de cumplimiento aduanero, análisis de datos, seguridad de cadena de suministro de software o ingeniería de seguridad aplicada.
+- Customs and trade: customs control, import/export documentation, tariff classification, valuation review, trade compliance.
+- Data and Business Intelligence: SQL, operational analysis, KPI concepts, dashboards, Python and data-science foundations.
+- Security engineering: SAST, software supply-chain review, CI/CD and GitHub Actions hardening, dependency analysis, evidence and audit workflows.
+- Software and systems: JavaScript/Node.js, Python, Git, Linux, Kubernetes, eBPF/Tetragon concepts, GitHub Actions.
+- Applied cryptography: artifact signing and verification, Ed25519, ML-DSA profiles, cryptographic agility, and standards-based migration research.
+- Languages: Spanish (native); English (technical reading).
